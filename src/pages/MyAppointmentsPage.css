@@ -1,0 +1,183 @@
+.appointments-main {
+  flex: 1;
+  max-width: 800px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 40px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+.page-section-title {
+  font-size: 1.6rem;
+  font-weight: 700;
+  letter-spacing: -0.4px;
+}
+
+.appointments-loader-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 250px;
+}
+
+/* Empty State Card */
+.no-appointments-card {
+  background: var(--bg-glass);
+  border: 1px solid var(--border-glass);
+  border-radius: 16px;
+  padding: 60px 40px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  color: var(--text-muted);
+  box-shadow: var(--shadow-md);
+}
+
+.no-app-icon {
+  font-size: 3rem;
+  opacity: 0.8;
+}
+
+.no-appointments-card h3 {
+  color: var(--text-main);
+  font-size: 1.3rem;
+}
+
+.no-appointments-card p {
+  max-width: 440px;
+  font-size: 0.95rem;
+  line-height: 1.5;
+  margin-bottom: 8px;
+}
+
+/* Appointments items list */
+.appointments-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.appointment-item {
+  background: var(--bg-glass);
+  border: 1px solid var(--border-glass);
+  border-radius: 12px;
+  padding: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  transition: var(--transition-smooth);
+}
+
+.appointment-item:hover {
+  border-color: var(--border-glass-focused);
+  box-shadow: var(--shadow-sm);
+}
+
+.appointment-item-cancelled {
+  opacity: 0.55;
+}
+
+.app-detail-left {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+/* Premium Visual Calendar Icon Badge */
+.app-calendar-icon {
+  width: 56px;
+  height: 60px;
+  background: var(--bg-secondary);
+  border: 1px solid var(--border-glass);
+  border-radius: 8px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  box-shadow: var(--shadow-sm);
+}
+
+.cal-month {
+  background: var(--color-primary);
+  color: white;
+  font-size: 0.65rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  padding: 3px 0;
+  letter-spacing: 0.5px;
+}
+
+.cal-day {
+  font-size: 1.3rem;
+  font-weight: 800;
+  color: var(--text-main);
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.app-time-info {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.app-date-text {
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: var(--text-main);
+}
+
+.app-time-range {
+  font-size: 0.9rem;
+  color: var(--text-muted);
+  font-weight: 500;
+}
+
+.app-actions-right {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+/* Status tags styling */
+.app-status {
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  font-weight: 700;
+  padding: 4px 10px;
+  border-radius: 20px;
+  letter-spacing: 0.5px;
+}
+
+.status-active {
+  background: var(--status-info-bg);
+  color: var(--status-info);
+}
+
+.status-cancelled {
+  background: var(--status-error-bg);
+  color: var(--status-error);
+}
+
+@media (max-width: 600px) {
+  .appointment-item {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 16px;
+    gap: 16px;
+  }
+  .app-actions-right {
+    width: 100%;
+    justify-content: space-between;
+    border-top: 1px solid var(--border-glass);
+    padding-top: 12px;
+  }
+}
